@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                 Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #ffd6e8; /* baby pink 🌸 */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 8px;
+    font-size: 2.6rem;
+    font-weight: 600;
+}
+
+#message {
+    margin-bottom: 22px;
+    font-size: 1.15rem;
+    color: #555;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.cell {
+    width: 100px;
+    height: 100px;
+    background: #fff;
+    border-radius: 18px;
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: #ff4f8b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    transition: transform 0.15s ease, background 0.2s ease;
+}
+
+.cell:hover {
+    transform: scale(1.08);
+    background: #ffeaf3;
+}
+
+button {
+    padding: 12px 26px;
+    border-radius: 24px;
+    border: none;
+    background: #ff4f8b;
+    color: white;
+    font-size: 1.05rem;
+    font-weight: 500;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    transition: background 0.2s ease, transform 0.15s ease;
+}
+
+button:hover {
+    background: #ff2f78;
+    transform: scale(1.06);
+}
