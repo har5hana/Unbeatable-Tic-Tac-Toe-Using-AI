@@ -7,7 +7,7 @@
 }
 
 body {
-    background-color: #ffd6e8; /* baby pink 🌸 */
+    background-color: #ffd6e8; 
     min-height: 100vh;
     display: flex;
     flex-direction: column;

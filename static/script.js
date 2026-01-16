@@ -2,7 +2,7 @@ const cells = document.querySelectorAll(".cell");
 const message = document.getElementById("message");
 const resetBtn = document.getElementById("resetBtn");
 
-/* Handle user clicking a cell */
+
 cells.forEach(cell => {
     cell.addEventListener("click", () => {
         const index = cell.getAttribute("data-index");
@@ -34,7 +34,7 @@ cells.forEach(cell => {
     });
 });
 
-/* Reset button logic */
+
 resetBtn.addEventListener("click", () => {
     fetch("/reset")
         .then(response => response.json())
@@ -44,7 +44,7 @@ resetBtn.addEventListener("click", () => {
         });
 });
 
-/* Update board UI */
+
 function updateBoard(board) {
     cells.forEach((cell, index) => {
         cell.textContent = board[index];
